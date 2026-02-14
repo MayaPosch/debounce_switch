@@ -1,0 +1,30 @@
+Hardware debounce
+
+Project details
+
+---
+
+Bounce is a property of mechanical switches, which makes it hard for electronics to determine accurately when a switch has been closed or opened. Depending on the exact contact properties, the switch can 'bounce' a number of times over the course of micro- to milliseconds. 
+
+To cope with this and present a clean, binary open/close signal to e.g. a microcontroller (MCU) the transition has to be buffered and effectively delayed until the contact has settled. While an MCU can opt to use a software solution that ignores the contact state, this adds complexity and overhead to the firmware. This also isn't really an option for more basic digital or analogue logic circuits.
+
+A universal solution is implemented in hardware, based around a capacitor that is discharged by the switch closing. This capacitor voltage is fed into a Schmitt trigger that implements a large dead zone (hysteresis) with only trigger points at the top and bottom ends of the range.
+
+---
+
+Hardware debounce board:
+
+- Discrete capacitor, resistors and diode.
+- Hex Schmitt trigger IC (CD40106)
+- THT or SMD
+
+- Capacitor:
+- R1: 
+- R2: 
+- Diode: 
+
+The inputs to each of the six channels is provided as an JST XH style male connector.
+
+The output is a single 6-pin JST XH-style male connector.
+
+Power & ground are provided by a single 2-pin JST XH-style male connector.
